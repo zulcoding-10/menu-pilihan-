@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Michroma&family=Orbitron:wght@400..900&family=Rubik+Iso&family=Tilt+Prism&display=swap"
+  rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Michroma&family=Orbitron:wght@400..900&family=Pixelify+Sans:wght@400..700&family=Rubik+Iso&family=Tilt+Prism&display=swap"
+  rel="stylesheet">
+  <link rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=music_note"
+  />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu pilihan</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin-top: 34px;
+    padding: 8px;
+    height: 650px;
+    width: 290px;
+    border-radius: 15px;
+    margin-right: 36px;
+    margin-left: 36px;
+    box-shadow: 0 0 8px #2eff2e;
+    border: 1px solid #2eff2e;
+    box-sizing: border-box;
+    background-color: #171717;
+  }
+
+  .container {
+    text-align: center;
+  }
+
+  .gambar-logo {
+    height: 65px;
+    border: 1px solid #2eff2e;
+    border-radius: 12px;
+    margin-top: 15px;
+  }
+
+  .container-h1 {
+    text-align: center;
+    color: white;
+    font-size: 8px;
+    font-family: "Orbitron", sans-serif;
+  }
+
+
+  .orbitron-<uniquifier> {
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+  }
+
+  .container-h3 {
+    text-align: center;
+    font-size: 10px;
+    color: white;
+    margin-top: -8px;
+    font-family: "Pixelify sans", sans-serif;
+  }
+
+
+  .pixelify-sans-<uniquifier> {
+    font-family: "Pixelify Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+  }
+
+  .container-btn {
+    text-align: center;
+  }
+  .btn {
+    border-radius: 13px;
+    height: 45px;
+    width: 250px;
+    padding: 2px;
+    color: white;
+    border: 1.8px solid #2eff2e;
+    margin-top: 25px;
+    background-color: rgba(80, 80, 80, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    font-family: "Pixelify Sans", sans-serif;
+  }
+  .btn {
+    transition: all 0.7s ease;
+  }
+
+  .btn:hover {
+    box-shadow: 0 0 10px 3px #4caf50;
+    transform: scale(1.05);
+  }
+
+  button:active {
+    box-shadow: 0 0 10px 3px #4CAF50;
+    /
+    transition: box-shadow 0.5s ease;
+  }
+
+  .container-web {
+    text-align: center;
+  }
+
+  button {
+    border-radius: 13px;
+    height: 45px;
+    width: 250px;
+    padding: 2px;
+    color: white;
+    border: 1.8px solid #2eff2e;
+    margin-top: 25px;
+    background-color: rgba(80, 80, 80, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    font-family: "Pixelify Sans", sans-serif;
+  }
+
+  button {
+    transition: all 0.7s ease;
+  }
+
+  button:hover {
+    box-shadow: 0 0 10px 3px #4caf50;
+    transform: scale(1.05);
+  }
+
+  button:active {
+    box-shadow: 0 0 10px 3px #4CAF50;
+    /
+    transition: box-shadow 0.5s ease;
+  }
+
+  .container-wa {
+    text-align: center;
+  }
+
+  button {
+    border-radius: 13px;
+    height: 45px;
+    width: 250px;
+    padding: 2px;
+    color: white;
+    border: 1.8px solid #2eff2e;
+    margin-top: 25px;
+    background-color: rgba(80, 80, 80, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    font-family: "Pixelify Sans", sans-serif;
+  }
+
+  button {
+    transition: all 0.7s ease;
+  }
+
+  button:hover {
+    box-shadow: 0 0 10px 3px #4caf50;
+    transform: scale(2.1);
+  }
+
+  button:active {
+    box-shadow: 0 0 10px 3px #4CAF50;
+    /
+    transition: box-shadow 0.6s ease;
+  }
+
+  .container-cs {
+    text-align: center;
+  }
+  
+  .container-tt {
+    text-align: center;
+  }
+  
+  .container-coding {
+    text-align: center;
+  }
+  
+  /* Animasi fade-in + slide-up */
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Terapkan ke semua elemen yang ada di body */
+body * {
+  animation: fadeSlide 0.8s ease forwards;
+  opacity: 0;
+}
+
+/* Delay otomatis sesuai urutan elemen di halaman */
+body *:nth-child(1) { animation-delay: 0.1s; }
+body *:nth-child(2) { animation-delay: 0.2s; }
+body *:nth-child(3) { animation-delay: 0.3s; }
+body *:nth-child(4) { animation-delay: 0.4s; }
+body *:nth-child(5) { animation-delay: 0.5s; }
+body *:nth-child(6) { animation-delay: 0.6s; }
+body *:nth-child(7) { animation-delay: 0.7s; }
+body *:nth-child(8) { animation-delay: 0.8s; }
+body *:nth-child(9) { animation-delay: 0.9s; }
+body *:nth-child(10) { animation-delay: 1s; }
+
+.footer-copy {
+  text-align: center;
+  padding: 10px;
+  font-size: 11px;
+  margin-top : 18px;
+  color: #aaa;
+  font-family: "Pixelify Sans", sans-serif;
+}
+
+button.active {
+  color: #f5f5f5; /* putih terang */
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff; /* cahaya putih */
+}
+</style>
+</head>
+<body>
+<div class="container">
+<img src="back.jpg" alt="images" class="gambar-logo"></img>
+</div>
+<div class="container-h1">
+<h1>WELCOME</h1>
+</div>
+<div class="container-h3">
+<h3>Hello all | this is the menu option </h3>
+</div>
+<div class="container-btn">
+<button id="btnMusic" class="btn">🎧 Klik | (Play music)</button>
+</div>
+<audio id="myAudio" src="music.mp3"></audio>
+<div class="container-web">
+<a href="web.html">
+<button>🌐WEB TOPUP</button>
+</a>
+</div>
+<div class="container-wa">
+<a href="about.html">
+<button>👤ABOUT ME</button>
+</a>
+</div>
+<div class="container-cs">
+<a href="https://wa.me/message/DQF32MNOMKIMM1">
+<button>🪀CS WHATSAPP</button>
+</a>
+</div>
+ <div class="container-tt">
+   <a href="https://www.tiktok.com/@finixzdevproject.com?_t=ZS-8yogJqxZO3U&_r=1">
+  <button>📱TIKTOK DEVPROJECT</button>
+   </a>
+    </div>
+  <div class="container-coding">
+   <a href="https://buildwithangga.com/">
+     <button>📝WEB BELAJAR PEMROGRAMAN</button>
+     </a>
+      </div>
+      <footer class="footer-copy">
+  &copy; 📌copyright 2025 Zul. All Rights Reserved.
+</footer>
+<script>
+const btn = document.getElementById('btnMusic');
+const audio = document.getElementById('myAudio');
+
+btn.addEventListener('click', () => {
+if (audio.paused) {
+audio.play();
+btn.classList.add('active');
+btn.textContent = '🎧 Klik | (Pause Music)';
+} else {
+audio.pause();
+btn.classList.remove('active');
+btn.textContent = '🎧 Klik | (Play Music)';
+}
+});
+
+const buttons = document.querySelectorAll('button'); // ambil semua tombol di halaman
+
+buttons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    buttons.forEach(b => b.classList.remove('active')); // hapus efek di semua tombol
+    btn.classList.add('active'); // kasih efek ke tombol yang diklik
+  });
+});
+
+document.addEventListener('click', (e) => {
+  if (e.target.tagName !== 'BUTTON') { // kalau klik bukan tombol
+    buttons.forEach(b => b.classList.remove('active')); // hilangkan efek
+  }
+});
+</script>
+</body>
+</html>
